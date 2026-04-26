@@ -1,2 +1,5 @@
+#python cache
+app/__pycache__/
+
 # Virtual enev
 Virtual/
